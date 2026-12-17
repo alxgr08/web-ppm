@@ -1,30 +1,30 @@
 # PPM · Gestión de portafolio de proyectos
 
-**[Ver la app en vivo →](https://main.d1x0c0t0mq8zy7.amplifyapp.com)**
+**[Abrir la aplicación](https://main.d1x0c0t0mq8zy7.amplifyapp.com)**
 
-Cuando una empresa lleva muchos proyectos a la vez, las preguntas importantes son siempre las mismas: *¿cómo vamos?, ¿qué proyecto conviene aprobar ahora?, ¿quién está sobrecargado?, ¿en qué se está yendo el presupuesto?* Esta aplicación junta todo eso en un solo lugar.
+Una empresa que maneja varios proyectos en paralelo necesita responder siempre lo mismo: *¿cómo avanzamos?, ¿qué proyecto conviene aprobar?, ¿quién tiene demasiada carga?, ¿a dónde va el presupuesto?* Esta aplicación concentra esas respuestas en un solo sitio.
 
-Es la parte visual (frontend) de un sistema de gestión de portafolio de proyectos que construimos en equipo en un curso de computación en la nube en **UTEC**. Yo me encargué de esta web.
+Corresponde a la interfaz (frontend) de un sistema de gestión de portafolio desarrollado en equipo para un curso de computación en la nube de **UTEC**. Mi responsabilidad fue esta web.
 
-## Qué se puede hacer
+## Funciones
 
 | Pantalla | Para qué sirve |
 |---|---|
-| **Inicio de sesión** | Entrar eligiendo la empresa; cada una ve solo sus propios datos. |
-| **Dashboard ejecutivo** | Ver de un vistazo el estado general del portafolio. |
-| **Admisión** | Revisar los proyectos propuestos, ordenados por prioridad, y ver si hay capacidad para aceptarlos. |
-| **Proyectos** | Buscar y filtrar todos los proyectos. |
-| **Detalle de proyecto** | Seguir tareas, presupuesto e historial de cambios. |
-| **Kanban** | Mover proyectos entre estados arrastrándolos. |
-| **Carga de trabajo** | Ver qué tan ocupada está cada persona del equipo. |
+| **Inicio de sesión** | Acceso por empresa; cada organización solo ve su información. |
+| **Dashboard ejecutivo** | Resumen rápido de cómo está el portafolio completo. |
+| **Admisión** | Lista de proyectos propuestos según su prioridad, junto con la capacidad disponible para asumirlos. |
+| **Proyectos** | Búsqueda y filtros sobre todos los proyectos. |
+| **Detalle de proyecto** | Seguimiento de tareas, presupuesto y cambios realizados. |
+| **Kanban** | Cambio de estado de los proyectos arrastrándolos entre columnas. |
+| **Carga de trabajo** | Nivel de ocupación de cada integrante del equipo. |
 
-## Lo más interesante
+## Lo que lo hace diferente
 
-El sistema está dividido en varios servicios independientes que se comunican por eventos. Por ejemplo, al marcar una tarea como completada, la web solo avisa al servicio de tareas; el avance del proyecto se recalcula solo en otro servicio y la pantalla se actualiza sola. Es una forma de construir software que escala bien y en la que cada pieza puede fallar sin tumbar a las demás.
+El sistema se compone de servicios independientes que se comunican mediante eventos. Al completar una tarea, por ejemplo, la web solo le informa al servicio de tareas; otro servicio recalcula el avance del proyecto por su cuenta y la pantalla se refresca automáticamente. Este enfoque permite crecer con facilidad y evita que la falla de una parte afecte al resto.
 
-También se puede trabajar en la web con **datos de prueba**, sin esperar a que el backend esté listo, y cambiar a los datos reales con una sola variable.
+Además, la web puede funcionar con **datos simulados** mientras el backend no esté disponible, y pasar a los datos reales cambiando una sola variable.
 
-## Hecho con
+## Tecnologías
 
 Next.js · TypeScript · Tailwind CSS · desplegado en AWS Amplify · consume 6 microservicios en AWS.
 
